@@ -1,0 +1,42 @@
+<script>
+(function () {
+  var PASSWORD = "trociny";  
+
+var secret = document.createElement("div");
+secret.id = "sekret";
+secret.hidden = true;
+secret.textContent = "Jeśli czytasz tego diva, hasło to trociny ;), chociaż równie dobrze można odkodować hasło Baza64 lub wywalić elementy strony z tym niesamowitym ``zabezpieczniem``";
+document.body.appendChild(secret);
+
+  try {
+    if (sessionStorage.getItem("unlocked") === "1") return;
+  } catch (e) {}
+
+  var gate = document.createElement("div");
+  gate.id = "gate";
+  gate.innerHTML =
+    '<div id="gate-box">' +
+      '<h3>aGFzxYJvIHRvIHRyb2Npbnk=</h3>' +
+      '<input type="password" id="gate-input" placeholder="Hasło" autofocus>' +
+      '<div id="gate-error"></div>' +
+      '<button id="gate-btn">Wejdź</button>' +
+    '</div>';
+  document.body.appendChild(gate);
+  document.body.style.overflow = "hidden";
+
+  function check() {
+    if (document.getElementById("gate-input").value === PASSWORD) {
+      try { sessionStorage.setItem("unlocked", "1"); } catch (e) {}
+      gate.remove();
+      document.body.style.overflow = "";
+    } else {
+      document.getElementById("gate-error").textContent = "Złe hasło";
+    }
+  }
+
+  document.getElementById("gate-btn").onclick = check;
+  document.getElementById("gate-input").addEventListener("keydown", function (e) {
+    if (e.key === "Enter") check();
+  });
+})();
+</script>

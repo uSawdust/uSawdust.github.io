@@ -1,0 +1,19 @@
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/erb-6.0.7/ext/erb/escape
+/usr/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261128-316372-htl8po sitelibdir\=./.gem.20261128-316372-htl8po clean
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261128-316372-htl8po sitelibdir\=./.gem.20261128-316372-htl8po
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261128-316372-htl8po sitelibdir\=./.gem.20261128-316372-htl8po install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20261128-316372-htl8po/erb
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261128-316372-htl8po sitelibdir\=./.gem.20261128-316372-htl8po clean

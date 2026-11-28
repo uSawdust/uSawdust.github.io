@@ -1,0 +1,19 @@
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+/usr/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261128-314124-j5k3ps sitelibdir\=./.gem.20261128-314124-j5k3ps clean
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261128-314124-j5k3ps sitelibdir\=./.gem.20261128-314124-j5k3ps
+compiling ruby_http_parser.c
+compiling ryah_http_parser.c
+linking shared-object ruby_http_parser.so
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261128-314124-j5k3ps sitelibdir\=./.gem.20261128-314124-j5k3ps install
+/usr/bin/install -c -m 0755 ruby_http_parser.so ./.gem.20261128-314124-j5k3ps
+
+current directory: /home/trocina/Documents/strona/uSawdust.github.io/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261128-314124-j5k3ps sitelibdir\=./.gem.20261128-314124-j5k3ps clean
